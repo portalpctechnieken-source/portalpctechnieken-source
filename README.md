@@ -1,18 +1,24 @@
 ![PortalPC · een huis op een printplaat](beelden/portalpc.png)
 
-# Ik bouw software voor het huis van alledag.
+# Eén huis, één dashboard.
 
-Een lamp aanzetten, even naar de voordeur kijken en weten hoeveel stroom je verbruikt. Waarom zou je daarvoor telkens een andere app moeten openen?
+Ik ben de maker achter **PortalPC** en **Mijn Huis 3D**. Ik wil kunnen zien wie er aanbelt, een lamp dimmen en mijn stroomverbruik bekijken zonder telkens van app te wisselen.
 
-Met **PortalPC** breng ik die dingen samen. Ik knutsel graag op het snijvlak van software, elektronica en 3D-printen. Mijn favoriete test is eenvoudig. Kan ik het ook met één tik op een tablet aan de muur?
+Ik combineer domotica, software en 3D-printen. Bij elke nieuwe functie stel ik mezelf dezelfde vraag. Kan iemand die weinig van techniek kent dit ook met één tik op een tablet gebruiken?
 
 <img src="beelden/monogram.png" align="right" width="104" alt="PortalPC">
 
 ## [Mijn Huis 3D](https://github.com/portalpctechnieken-source/mijn-huis-3d)
 
-Je begint met een lege woning. Kies zelf wat je wilt zien. Begin met een lamp, voeg je meter toe of maak een overzicht van je eigen camera’s. Je kiest ook zelf op welk scherm je het gebruikt.
+Je begint met een lege woning. Kies zelf wat je wilt zien. Begin met een lamp, voeg je meter toe of maak een overzicht van je eigen camera’s. Op de ene tablet zet je de deurbel vooraan, op de andere de radio en je 3D-printer.
 
 **[Download de nieuwste versie](https://github.com/portalpctechnieken-source/mijn-huis-3d/releases/latest)** &nbsp; · &nbsp; [Handleiding](https://github.com/portalpctechnieken-source/mijn-huis-3d#readme) &nbsp; · &nbsp; [Open de webapp](https://portalpctechnieken-source.github.io/mijn-huis-3d/)
+
+### Zo ziet het eruit
+
+[![Voorbeeldwoning met de tools en energiemetingen](beelden/voorbeeld-31.png)](https://github.com/portalpctechnieken-source/mijn-huis-3d#readme)
+
+*Fictieve woning en voorbeeldmetingen.* &nbsp; [Bekijk ook het telefoonscherm](beelden/telefoon-31.png)
 
 ---
 
